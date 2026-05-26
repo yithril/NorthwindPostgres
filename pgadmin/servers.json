@@ -1,0 +1,14 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Northwind",
+      "Group": "Servers",
+      "Host": "db",
+      "Port": 5432,
+      "MaintenanceDB": "northwind",
+      "Username": "postgres",
+      "PassFile": "/tmp/pgpassfile",
+      "SSLMode": "prefer"
+    }
+  }
+}
